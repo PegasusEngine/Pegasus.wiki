@@ -18,7 +18,7 @@ Pegasus offers low level access (vertex / texures / shaders / compute) through a
 * [Timeline](Timeline)
    * [Scripting in the timeline](ScriptingInTimeline)
 * [Assets](Assets)
-* [The Graph System](Graph System)
+* [Graph System](Graph System)
 * [Meshes](Meshes)
 * [Textures](Textures)
 * [Render API](RenderApi)
