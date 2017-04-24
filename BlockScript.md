@@ -3,7 +3,7 @@
 * [Running BlockScripts](#running-blockscripts)
 * [Implementation details](#implementation-details)
 * [Extending BlockScript](#extending-blockscript)
-* [Tutorial] (#tutorial)
+* [Tutorial](#tutorial)
 * [Autotests](#autotests)
 
 ***
