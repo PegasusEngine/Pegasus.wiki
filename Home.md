@@ -21,5 +21,5 @@ Pegasus offers low level access (vertex / texures / shaders / compute) through a
 * [The Graph System](Graph System)
 * [Meshes](Meshes)
 * [Textures](Textures)
-* [Render API] (RenderApi)
+* [Render API](RenderApi)
 * [RenderSystems](RenderSystems)
